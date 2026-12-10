@@ -124,6 +124,10 @@ h1 em, h2 em { color: var(--pink); font-weight: 500; }
 .signature span { font-style: normal; }
 .footer { display: flex; justify-content: center; align-items: center; gap: 1rem; padding: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
 .footer span:nth-child(2) { color: var(--pink); }
+.closing-love { min-height: 42vh; display: grid; place-items: center; padding: 3rem 1.25rem; background: var(--surface-soft); text-align: center; transition: background-color .45s ease; }
+.closing-love p { margin: 0; color: var(--text); font: 400 clamp(4.5rem, 15vw, 10rem)/.9 "Great Vibes", cursive; letter-spacing: 0; }
+.closing-love span { display: inline-block; color: var(--pink); font-family: var(--sans); font-size: .8em; animation: closing-heart-beat 1.8s ease-in-out infinite; }
+@keyframes closing-heart-beat { 0%, 100% { transform: scale(1); } 12% { transform: scale(1.14); } 24% { transform: scale(1); } 36% { transform: scale(1.1); } 48% { transform: scale(1); } }
 :focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
 
 @media (max-width: 760px) {
@@ -151,4 +155,5 @@ h1 em, h2 em { color: var(--pink); font-weight: 500; }
   *, *::before, *::after { transition-duration: .01ms !important; }
   .theme-transitioning .theme-toggle { animation-duration: .2s !important; }
   .theme-transitioning body::after { animation-duration: .25s !important; }
+  .closing-love span { animation: none; }
 }
